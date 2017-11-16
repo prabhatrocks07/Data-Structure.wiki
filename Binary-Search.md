@@ -3,25 +3,28 @@
 	public static void main(String[] args) {
 		Integer[] arr = new Integer[]{11, 33, 44, 55, 66, 90};
 		int value = 90;
-		binarySearch(arr, value);
+		int index = search(arr, value);
+		System.out.println("Value found at : " + index);
 	}
 
-	private static void binarySearch(Integer[] arr, int value) {
-		int lowIndex = 0;
-		int highIndex = arr.length-1;
-		
-		while (lowIndex <= highIndex) {
-			int midIndex = (lowIndex + highIndex) / 2;
-			if(arr[midIndex] < value) {
-				lowIndex = midIndex+1;
-			} else if(arr[midIndex] > value) {
-				highIndex = midIndex-1;
+	private static int search(Integer[] arr, int value) {
+		return binarySearch(arr, value, 0, arr.length - 1);
+	}
+
+	private static int binarySearch(Integer[] arr, int value, int start, int end) {
+
+		if (start > end) {
+			return -1;
+		} else {
+			int mid = (start + end) / 2;
+			if (arr[mid] == value) {
+				return mid;
+			} else if (arr[mid] > value) {
+				return binarySearch(arr, value, start, mid - 1);
 			} else {
-				System.out.println("Found match for " + value + " at index " + midIndex);
-				lowIndex = highIndex+1;
+				return binarySearch(arr, value, mid + 1, end);
 			}
 		}
-		
-	}
 
+	}
     }
