@@ -5,7 +5,7 @@
     * @author M1025175
     * Date Jan 6, 2020
     */
-   public class ReverseWordOfSentence {
+     public class ReverseWordOfSentence {
 	
 	/**
 	 * Method which accepts a input string and perform the logic to reverse the words of a sentence
