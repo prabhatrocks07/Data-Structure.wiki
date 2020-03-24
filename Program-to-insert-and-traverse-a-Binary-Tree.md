@@ -4,6 +4,7 @@
 
     /**
     * Program to insert and traverse a Binary Tree
+    * @author Prabhat
     * Date: Jan 04, 2020
     */
     public class BinaryTree {
