@@ -2,7 +2,7 @@
 
     /**
     * Program to reverse the words in a sentence
-    * @author M1025175
+    * @author Prabhat
     * Date Jan 6, 2020
     */
      public class ReverseWordOfSentence {
